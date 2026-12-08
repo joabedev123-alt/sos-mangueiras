@@ -1,0 +1,132 @@
+{
+  "pending": [
+    {
+      "page": 82,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 82,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 83,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 83,
+      "text": "mecânica.",
+      "reason": "linha-ambigua",
+      "family": "20W50, especialmente em condições de maior temperatura ou folga"
+    },
+    {
+      "page": 83,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 84,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 85,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 85,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 87,
+      "text": "conforme a especificação.",
+      "reason": "linha-ambigua",
+      "family": "15W40, comum em veículos leves, utilitários e motores diesel"
+    },
+    {
+      "page": 87,
+      "text": "mecânica.",
+      "reason": "linha-ambigua",
+      "family": "20W50, especialmente em condições de maior temperatura ou folga"
+    },
+    {
+      "page": 57,
+      "text": "ARRUELA TR 22MM | 1692",
+      "reason": "codigo-duplicado-na-familia",
+      "family": "ARRUELA TR"
+    }
+  ],
+  "meta": {
+    "pagesParsed": 90,
+    "familyCount": 198,
+    "variantCount": 2040,
+    "pendingCount": 11,
+    "codeCollisions": {
+      "193": [
+        {
+          "familySlug": "oleo-140-20-lt",
+          "categorySlug": "oleos-lubrificantes",
+          "name": "ÓLEO 140 20 LT",
+          "page": 86
+        },
+        {
+          "familySlug": "oleo-atf-20-lt",
+          "categorySlug": "oleos-lubrificantes",
+          "name": "ÓLEO ATF 20 LT",
+          "page": 86
+        }
+      ],
+      "624": [
+        {
+          "familySlug": "emenda-espigao",
+          "categorySlug": "outros",
+          "name": "EMENDA ESPIGAO 1",
+          "page": 23
+        },
+        {
+          "familySlug": "valvula-buzina-cordinha",
+          "categorySlug": "valvulas-registros",
+          "name": "VÁLVULA BUZINA CORDINHA",
+          "page": 90
+        }
+      ]
+    },
+    "sampleCheck": {
+      "5": [
+        {
+          "family": "MANGUEIRA SAE100 R6",
+          "variant": "MANGUEIRA SAE100 R6 1/4",
+          "page": 2,
+          "hintMatch": true
+        }
+      ],
+      "15": [
+        {
+          "family": "MANGUEIRA SAE100 R1",
+          "variant": "MANGUEIRA SAE100 R1 1/4 AT/ EN 853 1SN",
+          "page": 2,
+          "hintMatch": true
+        }
+      ],
+      "24": [
+        {
+          "family": "MANGUEIRA SAE100 R2",
+          "variant": "MANGUEIRA SAE100 R2 1/4 AT/DIN 853 2SN",
+          "page": 3,
+          "hintMatch": true
+        }
+      ]
+    }
+  }
+}
