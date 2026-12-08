@@ -53,3 +53,5 @@ next-env.d.ts
 /exemplo*.png
 /prompt-cursor-sos-mangueiras.md
 /public/referencia-layout.jpg
+
+.vercel
