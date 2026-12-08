@@ -1,0 +1,9 @@
+﻿_assets_raw
+_catalog_extract
+.next
+node_modules
+.git
+Catalago empresa.pdf
+exemplo 0101.png
+*.md
+!README.md
