@@ -59,6 +59,12 @@ export const productGallery = [
     title: "Fixadores",
     caption: "Allen, porcas e medidas sob consulta no catálogo.",
   },
+  {
+    src: "/media/produtos-baterias.jpg",
+    alt: "Diversas variedades de baterias",
+    title: "Baterias",
+    caption: "Várias capacidades para veículos e equipamentos.",
+  },
 ] as const;
 
 export const workHighlights = [

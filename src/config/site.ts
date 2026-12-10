@@ -145,6 +145,15 @@ export const siteConfig = {
       alt: "Mangueiras de sucção espiraladas em várias cores",
     },
   },
+  batteries: {
+    title: "Diversas variedades de bateria",
+    text: "Linha de baterias em diferentes capacidades para veículos e equipamentos. Consulte o modelo ideal e a disponibilidade pelo catálogo ou WhatsApp.",
+    href: "/catalogo/outros/bateria",
+    image: {
+      src: "/media/produtos-baterias.jpg",
+      alt: "Diversas variedades de baterias automotivas e industriais",
+    },
+  },
   missingPhotos: [
     "Fachada das unidades",
     "Bancada em operação",

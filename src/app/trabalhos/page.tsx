@@ -39,6 +39,11 @@ const gallery = [
     alt: "Parafusos Allen pretos e porcas metálicas",
     caption: "Parafusos Allen e porcas para montagem",
   },
+  {
+    src: "/media/produtos-baterias.jpg",
+    alt: "Diversas variedades de baterias",
+    caption: "Diversas variedades de bateria",
+  },
 ];
 
 export default function TrabalhosPage() {

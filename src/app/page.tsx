@@ -354,8 +354,38 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. Fixadores / parafusos e porcas */}
+      {/* 9. Baterias */}
       <section className="section section-light">
+        <div className="container">
+          <div className="row g-4 align-items-center">
+            <div className="col-lg-6">
+              <div className="media-frame">
+                <Image
+                  src={siteConfig.batteries.image.src}
+                  alt={siteConfig.batteries.image.alt}
+                  width={1152}
+                  height={864}
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div className="col-lg-6">
+              <p className="eyebrow" style={{ color: "#a88600" }}>
+                Energia
+              </p>
+              <h2 className="section-title">{siteConfig.batteries.title}</h2>
+              <div className="fillet" />
+              <p>{siteConfig.batteries.text}</p>
+              <Link className="btn btn-sos" href={siteConfig.batteries.href}>
+                Ver no catálogo
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 10. Fixadores / parafusos e porcas */}
+      <section className="section section-white">
         <div className="container">
           <div className="row g-4 align-items-center">
             <div className="col-lg-5">
@@ -391,8 +421,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 10. Consulta ao catálogo — secundária */}
-      <section className="section-tight section-white">
+      {/* 11. Consulta ao catálogo — secundária */}
+      <section className="section-tight section-light">
         <div className="container">
           <div className="catalog-cta d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
             <p className="mb-0">
@@ -405,8 +435,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 11. Unidades */}
-      <section className="section section-light">
+      {/* 12. Unidades */}
+      <section className="section section-white">
         <div className="container">
           <div className="row mb-4">
             <div className="col-lg-8">
