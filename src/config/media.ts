@@ -65,7 +65,7 @@ export const workHighlights = [
   {
     title: "Fabricação de conexões",
     text: "Fabricamos e adaptamos conexões a partir de modelo, desenho ou foto. Útil quando o item original não está disponível ou precisa de alteração de rosca e direção.",
-    image: "/media/produto-conexao-eletrica.jpg",
+    image: "/media/servico-fabricacao-conexoes.jpg",
     href: "/servicos/fabricacao-de-conexoes",
   },
 ] as const;

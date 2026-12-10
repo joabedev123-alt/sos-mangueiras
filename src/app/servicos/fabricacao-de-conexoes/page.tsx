@@ -26,8 +26,8 @@ export default function FabricacaoConexoesPage() {
         "Tipo de rosca, bitola e aplicação",
         "Fotos nítidas da conexão e do ponto de uso",
       ]}
-      imageSrc="/media/produto-conexao-eletrica.jpg"
-      imageAlt="Conexão metálica de referência para fabricação sob consulta"
+      imageSrc="/media/servico-fabricacao-conexoes.jpg"
+      imageAlt="Conexões hidráulicas e pneumáticas metálicas para venda e fabricação"
     />
   );
 }

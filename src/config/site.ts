@@ -101,7 +101,7 @@ export const siteConfig = {
         "Atendimento a partir de amostra, desenho, medidas ou referência, sujeito à avaliação da equipe.",
       href: "/servicos/fabricacao-de-conexoes",
       icon: "bi-nut",
-      image: "/media/produto-conexao-eletrica.jpg",
+      image: "/media/servico-fabricacao-conexoes.jpg",
     },
   ],
   structureGallery: [
