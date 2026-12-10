@@ -37,7 +37,7 @@ export const siteConfig = {
       hoursNote: "Consulte o horário pelo WhatsApp",
       contactConfirmed: true as boolean,
       isPrimary: true as boolean,
-      image: "/media/loja-valparaiso.jpg",
+      image: "/media/fachada-valparaiso.jpg",
       imageAlt: "Fachada e interior da SOS em Valparaíso de Goiás",
       contactCta: "Contato Valparaíso",
       notes: [
@@ -63,7 +63,7 @@ export const siteConfig = {
       hoursNote: "Consulte o horário pelo WhatsApp da unidade",
       contactConfirmed: true as boolean,
       isPrimary: false as boolean,
-      image: "/media/loja-jardim-inga.jpg",
+      image: "/media/fachada-jardim-inga.jpg",
       imageAlt: "Fachada da SOS Mangueiras e Conexões — Jardim Ingá",
       contactCta: "Contato Jardim Ingá",
       notes: [

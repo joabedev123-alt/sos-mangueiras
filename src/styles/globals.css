@@ -949,11 +949,20 @@ h4,
 
   .unit-spotlight-body .d-flex.flex-wrap {
     flex-direction: column;
+    align-items: stretch;
+  }
+
+  .unit-spotlight-body .btn + .btn {
+    margin-left: 0 !important;
   }
 
   .unit-badge {
     font-size: 0.75rem;
     padding: 0.3rem 0.55rem;
+  }
+
+  #lojas .row.g-4 {
+    --bs-gutter-y: 1.25rem;
   }
 
   .page-hero {
