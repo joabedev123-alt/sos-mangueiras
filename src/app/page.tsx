@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
-import { generalWhatsAppUrl } from "@/lib/whatsapp";
+import { generalWhatsAppUrl, unitWhatsAppUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
   title: `${siteConfig.name} — ${siteConfig.tagline}`,
@@ -203,14 +203,22 @@ export default function HomePage() {
         <div className="container">
           <div className="row g-4 align-items-center">
             <div className="col-lg-6">
-              <div className="media-frame">
+              <div className="media-frame media-frame--natural">
                 <Image
-                  src="/media/produto-valvula.jpg"
-                  alt="Componente hidráulico típico das demandas atendidas pela SOS"
-                  width={640}
-                  height={520}
-                  loading="lazy"
-                  style={{ width: "100%", height: 420, objectFit: "cover" }}
+                  src="/media/atendimento-headset.jpg"
+                  alt="Atendente da SOS com headset em mesa de atendimento, com computador e fone"
+                  width={1400}
+                  height={1050}
+                  loading="eager"
+                  priority
+                  sizes="(max-width: 991px) 100vw, 50vw"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    aspectRatio: "4 / 3",
+                    objectFit: "cover",
+                    objectPosition: "left center",
+                  }}
                 />
               </div>
             </div>
@@ -435,73 +443,91 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 12. Unidades */}
-      <section className="section section-white">
+      {/* 12. Unidades — atenção Valparaíso e Jardim Ingá */}
+      <section className="section section-white" id="lojas">
         <div className="container">
           <div className="row mb-4">
             <div className="col-lg-8">
               <p className="eyebrow" style={{ color: "#a88600" }}>
-                Unidades
+                Nossas lojas
               </p>
-              <h2 className="section-title">Onde encontrar a SOS</h2>
+              <h2 className="section-title">Valparaíso e Jardim Ingá</h2>
               <div className="fillet" />
+              <p className="mb-0 text-secondary">
+                Duas unidades com atendimento próprio. Escolha a loja mais
+                próxima e fale direto pelo botão de contato.
+              </p>
             </div>
           </div>
-          <div className="row g-3 mb-4">
+          <div className="row g-4 mb-4">
             {siteConfig.units.map((unit) => (
               <div className="col-md-6" key={unit.id}>
-                <article className="unit-card">
-                  <h3 className="h4">{unit.city}</h3>
-                  <p className="mb-1">{unit.addressLine}</p>
-                  <p className="small text-secondary">CEP {unit.cep}</p>
-                  {unit.contactConfirmed && unit.phoneDisplay ? (
-                    <p className="mb-3">
-                      <a href={`tel:${unit.phoneTel}`}>
-                        {unit.phoneDisplay} (Valparaíso)
+                <article className="unit-spotlight" id={`loja-${unit.id}`}>
+                  <div className="unit-spotlight-media">
+                    <Image
+                      src={unit.image}
+                      alt={unit.imageAlt}
+                      width={1024}
+                      height={672}
+                      loading="lazy"
+                      sizes="(max-width: 767px) 100vw, 50vw"
+                      style={{
+                        width: "100%",
+                        height: "100%",
+                        objectFit: "cover",
+                      }}
+                    />
+                    {unit.isPrimary ? (
+                      <span className="unit-badge">Contato principal</span>
+                    ) : null}
+                  </div>
+                  <div className="unit-spotlight-body">
+                    <p className="eyebrow mb-1" style={{ color: "#a88600" }}>
+                      {unit.label}
+                    </p>
+                    <h3 className="h4">{unit.city}</h3>
+                    <p className="mb-1">{unit.addressLine}</p>
+                    <p className="small text-secondary mb-2">CEP {unit.cep}</p>
+                    {unit.whatsappDisplay ? (
+                      <p className="mb-3">
+                        <i
+                          className="bi bi-whatsapp me-1"
+                          aria-hidden="true"
+                        />
+                        {unit.whatsappDisplay}
+                      </p>
+                    ) : null}
+                    <div className="d-flex flex-wrap gap-2">
+                      <a
+                        className="btn btn-sos"
+                        href={unitWhatsAppUrl(unit.id)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <i
+                          className="bi bi-whatsapp me-2"
+                          aria-hidden="true"
+                        />
+                        {unit.contactCta}
                       </a>
-                    </p>
-                  ) : (
-                    <p className="small text-secondary mb-3">
-                      Contato local pendente de confirmação. Use o WhatsApp de
-                      Valparaíso.
-                    </p>
-                  )}
-                  <a
-                    className="btn btn-sos btn-sm"
-                    href={unit.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Como chegar
-                  </a>
+                      <a
+                        className="btn btn-outline-dark"
+                        href={unit.mapsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Como chegar
+                      </a>
+                    </div>
+                  </div>
                 </article>
               </div>
             ))}
           </div>
-          <div className="map-placeholder">
-            <div>
-              <p className="mb-2">
-                <strong>Rotas no Google Maps</strong>
-              </p>
-              <p className="mb-3 text-secondary">
-                Incorporação de mapa sob demanda — use os botões de cada unidade
-                para abrir a rota.
-              </p>
-              <div className="d-flex flex-wrap gap-2 justify-content-center">
-                {siteConfig.units.map((unit) => (
-                  <a
-                    key={unit.id}
-                    className="btn btn-outline-dark btn-sm"
-                    href={unit.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Rota {unit.shortCity}
-                  </a>
-                ))}
-              </div>
-            </div>
-          </div>
+          <p className="text-center small text-secondary mb-0">
+            O botão flutuante de WhatsApp abre o contato de Valparaíso.{" "}
+            <Link href="/unidades">Ver todas as informações das unidades</Link>
+          </p>
         </div>
       </section>
     </>

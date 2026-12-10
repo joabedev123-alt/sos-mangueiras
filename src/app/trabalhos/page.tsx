@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 const gallery = [
   ...siteConfig.structureGallery,
   {
-    src: "/media/produto-terminal.jpg",
-    alt: "Terminal hidráulico",
+    src: "/media/prensagem-mangueira-operacao.jpg",
+    alt: "Técnico realizando a prensagem de uma mangueira hidráulica",
     caption: "Terminais para montagem e prensagem",
   },
   {

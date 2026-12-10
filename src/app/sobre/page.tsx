@@ -48,8 +48,9 @@ export default function SobrePage() {
                 certo — reposição, montagem ou serviço de oficina.
               </p>
               <p className="mb-0">
-                Unidades em Valparaíso de Goiás e Luziânia. O contato confirmado
-                no site é o WhatsApp de Valparaíso.
+                Unidades em Valparaíso de Goiás e Jardim Ingá. O contato
+                principal do site (botão flutuante) é o WhatsApp de Valparaíso;
+                cada loja também tem seu próprio botão de contato.
               </p>
             </div>
             <div className="col-lg-6">

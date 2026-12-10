@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ContactForm } from "@/components/ContactForm";
 import { PageHero } from "@/components/PageHero";
 import { getPrimaryUnit, siteConfig } from "@/config/site";
-import { generalWhatsAppUrl } from "@/lib/whatsapp";
+import { unitWhatsAppUrl } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
   title: "Contato",
@@ -30,25 +30,41 @@ export default function ContatoPage() {
         <div className="container">
           <div className="row g-4">
             <div className="col-lg-5">
-              <h2 className="h4">Canais confirmados</h2>
-              <ul className="list-unstyled d-grid gap-3 mb-4">
-                <li>
-                  <a
-                    className="btn btn-sos"
-                    href={generalWhatsAppUrl()}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <i className="bi bi-whatsapp me-2" aria-hidden="true" />
-                    WhatsApp {primary.whatsappDisplay}
-                  </a>
-                </li>
-                <li>
-                  <a href={`tel:${primary.phoneTel}`}>
-                    <i className="bi bi-telephone me-2" aria-hidden="true" />
-                    {primary.phoneDisplay} (Valparaíso)
-                  </a>
-                </li>
+              <h2 className="h4">Fale com a loja</h2>
+              <div className="d-grid gap-3 mb-4">
+                {siteConfig.units.map((unit) => (
+                  <div key={unit.id} className="unit-card p-3">
+                    <p className="eyebrow mb-1" style={{ color: "#a88600" }}>
+                      {unit.label}
+                      {unit.isPrimary ? " · principal" : ""}
+                    </p>
+                    <p className="mb-2 fw-semibold">{unit.city}</p>
+                    <div className="d-flex flex-wrap gap-2">
+                      <a
+                        className={
+                          unit.isPrimary ? "btn btn-sos btn-sm" : "btn btn-outline-dark btn-sm"
+                        }
+                        href={unitWhatsAppUrl(unit.id)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <i className="bi bi-whatsapp me-1" aria-hidden="true" />
+                        {unit.contactCta}
+                      </a>
+                      {unit.phoneTel ? (
+                        <a
+                          className="btn btn-outline-dark btn-sm"
+                          href={`tel:${unit.phoneTel}`}
+                        >
+                          {unit.phoneDisplay}
+                        </a>
+                      ) : null}
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <ul className="list-unstyled d-grid gap-2 mb-4">
                 <li>
                   <a
                     href={siteConfig.instagram.url}
@@ -61,15 +77,14 @@ export default function ContatoPage() {
                 </li>
               </ul>
 
-              <h2 className="h5">Unidades</h2>
+              <h2 className="h5">Endereços</h2>
               <p>
-                Veja endereços e rotas em{" "}
-                <Link href="/unidades">Unidades</Link>. O contato local de
-                Luziânia permanece omitido até confirmação.
+                Veja fachadas, rotas e avaliações em{" "}
+                <Link href="/unidades">Unidades</Link>. O botão flutuante e o
+                formulário abaixo abrem o WhatsApp de {primary.shortCity}.
               </p>
               <p className="muted-note mb-0">
-                Horário: consulte pelo WhatsApp. Avaliações: use o link da ficha
-                no Google em cada unidade.
+                Horário: consulte pelo WhatsApp de cada loja.
               </p>
             </div>
 

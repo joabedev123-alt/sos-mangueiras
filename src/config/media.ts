@@ -30,8 +30,8 @@ export const productGallery = [
     caption: "Engates e terminais para montagem rápida.",
   },
   {
-    src: "/media/produto-terminal.jpg",
-    alt: "Terminal hidráulico",
+    src: "/media/prensagem-mangueira-operacao.jpg",
+    alt: "Técnico realizando a prensagem de uma mangueira hidráulica",
     title: "Terminais",
     caption: "Terminais para prensagem e montagem de mangueiras.",
   },

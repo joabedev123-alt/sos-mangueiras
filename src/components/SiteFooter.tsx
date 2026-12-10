@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getPrimaryUnit, siteConfig } from "@/config/site";
-import { generalWhatsAppUrl } from "@/lib/whatsapp";
+import { unitWhatsAppUrl } from "@/lib/whatsapp";
 
 export function SiteFooter() {
   const year = new Date().getFullYear();
@@ -60,40 +60,38 @@ export function SiteFooter() {
 
           <div className="col-lg-4">
             <h2 className="footer-title h6">Unidades e contato</h2>
-            <ul className="list-unstyled d-grid gap-2 mb-3">
-              <li>
-                <a href={`tel:${primary.phoneTel}`}>
-                  <i className="bi bi-telephone me-2" aria-hidden="true" />
-                  {primary.phoneDisplay} (Valparaíso)
-                </a>
-              </li>
-              <li>
-                <a
-                  href={generalWhatsAppUrl()}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i className="bi bi-whatsapp me-2" aria-hidden="true" />
-                  WhatsApp Valparaíso
-                </a>
-              </li>
-            </ul>
             <div className="d-grid gap-3">
               {siteConfig.units.map((unit) => (
                 <div key={unit.id}>
-                  <strong>{unit.city}</strong>
+                  <strong>
+                    {unit.label}
+                    {unit.isPrimary ? " · principal" : ""}
+                  </strong>
                   <p className="small mb-1">{unit.addressLine}</p>
-                  <a
-                    href={unit.mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="small"
-                  >
-                    Como chegar
-                  </a>
+                  <div className="d-flex flex-wrap gap-2 small">
+                    <a
+                      href={unitWhatsAppUrl(unit.id)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <i className="bi bi-whatsapp me-1" aria-hidden="true" />
+                      {unit.contactCta}
+                    </a>
+                    <a
+                      href={unit.mapsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Como chegar
+                    </a>
+                  </div>
                 </div>
               ))}
             </div>
+            <p className="small muted-note mt-3 mb-0">
+              WhatsApp principal do site: {primary.shortCity} (
+              {primary.whatsappDisplay}).
+            </p>
           </div>
         </div>
 

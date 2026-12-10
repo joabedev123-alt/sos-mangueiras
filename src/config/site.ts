@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "SOS",
   tagline: "Linha Leve e Pesada",
   description:
-    "Mangueiras hidráulicas, conexões e serviços de oficina em Valparaíso de Goiás e Luziânia. Prensagem, torno e solda, fabricação de conexões e atendimento sob consulta.",
+    "Mangueiras hidráulicas, conexões e serviços de oficina em Valparaíso de Goiás e Jardim Ingá. Prensagem, torno e solda, fabricação de conexões e atendimento sob consulta.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://sosmangueiras.com.br",
   locale: "pt-BR",
   instagram: {
@@ -24,6 +24,7 @@ export const siteConfig = {
       city: "Valparaíso de Goiás",
       shortCity: "Valparaíso",
       state: "GO",
+      label: "Loja Valparaíso",
       addressLine:
         "Rua 15, 6, Quadra 54, Parque Esplanada II, Valparaíso de Goiás – GO",
       cep: "72878-042",
@@ -35,36 +36,39 @@ export const siteConfig = {
       whatsappE164: "5561998180235",
       hoursNote: "Consulte o horário pelo WhatsApp",
       contactConfirmed: true as boolean,
-      catalogCoverWhatsApp: null as string | null,
-      catalogCoverAddressDetail: null as string | null,
+      isPrimary: true as boolean,
+      image: "/media/loja-valparaiso.jpg",
+      imageAlt: "Fachada e interior da SOS em Valparaíso de Goiás",
+      contactCta: "Contato Valparaíso",
       notes: [
-        "Contato principal identificado para Valparaíso de Goiás.",
-        "Horário comercial pendente de confirmação.",
+        "Contato principal do site e do botão flutuante de WhatsApp.",
+        "Horário comercial: consulte pelo WhatsApp.",
       ],
     },
     {
-      id: "luziania",
-      city: "Luziânia",
-      shortCity: "Luziânia",
+      id: "jardim-inga",
+      city: "Jardim Ingá",
+      shortCity: "Jardim Ingá",
       state: "GO",
-      addressLine: "Rua Santa Bárbara, s/n, Santa Edwirges, Luziânia – GO",
+      label: "Loja Jardim Ingá",
+      addressLine:
+        "Rua Santa Bárbara, s/n, Santa Edwirges / Jardim Ingá – GO",
       cep: "72851-510",
       mapsUrl: "https://maps.app.goo.gl/yxSkbdG1v4THD2Mw9?g_st=iw",
       googlePlaceUrl: "https://maps.app.goo.gl/yxSkbdG1v4THD2Mw9?g_st=iw",
-      phoneDisplay: null as string | null,
-      phoneTel: null as string | null,
-      whatsappDisplay: null as string | null,
-      whatsappE164: null as string | null,
-      catalogCoverWhatsApp: "(61) 99887-0988" as string | null,
-      catalogCoverAddressDetail:
-        "Rua Santa Bárbara, Quadra 2 Lote 17, Lojas 1 e 2 Posto Machado, Luziânia-GO" as
-          | string
-          | null,
-      hoursNote: "Consulte o horário pelo WhatsApp de Valparaíso",
-      contactConfirmed: false as boolean,
+      phoneDisplay: "(61) 99887-0988",
+      phoneTel: "+5561998870988",
+      whatsappDisplay: "(61) 99887-0988",
+      whatsappE164: "5561998870988",
+      hoursNote: "Consulte o horário pelo WhatsApp da unidade",
+      contactConfirmed: true as boolean,
+      isPrimary: false as boolean,
+      image: "/media/loja-jardim-inga.jpg",
+      imageAlt: "Fachada da SOS Mangueiras e Conexões — Jardim Ingá",
+      contactCta: "Contato Jardim Ingá",
       notes: [
-        "Endereço conforme ficha do Google Maps vinculada.",
-        "Contato local próprio pendente de confirmação.",
+        "Unidade Jardim Ingá com atendimento próprio pelo WhatsApp.",
+        "Número da capa do catálogo / material da unidade — confirme se houver atualização.",
       ],
     },
   ],
@@ -106,8 +110,8 @@ export const siteConfig = {
   ],
   structureGallery: [
     {
-      src: "/media/vitrine-produtos.jpg",
-      alt: "Linha de mangueiras, mangotes e conexões da SOS",
+      src: "/media/linha-produtos-reposicao.jpg",
+      alt: "Seleção de mangueiras, conexões, engates, parafusos, sucção e baterias para reposição e montagem",
       caption: "Linha de produtos para reposição e montagem",
     },
     {
@@ -155,7 +159,6 @@ export const siteConfig = {
     },
   },
   missingPhotos: [
-    "Fachada das unidades",
     "Bancada em operação",
     "Prensa de mangueiras",
     "Torno e área de solda",
