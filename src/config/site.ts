@@ -136,6 +136,15 @@ export const siteConfig = {
       },
     ],
   },
+  suctionHoses: {
+    title: "Mangueiras de sucção",
+    text: "Mangotes e mangueiras espiraladas para sucção e descarga de água e líquidos compatíveis. Consulte cores, bitolas e aplicação no catálogo.",
+    href: "/catalogo/mangueiras-ar-agua/mangueira-succao",
+    image: {
+      src: "/media/produtos-mangueiras-succao.jpg",
+      alt: "Mangueiras de sucção espiraladas em várias cores",
+    },
+  },
   missingPhotos: [
     "Fachada das unidades",
     "Bancada em operação",

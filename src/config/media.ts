@@ -18,10 +18,10 @@ export const productGallery = [
     caption: "Adaptações e conexões sob avaliação técnica.",
   },
   {
-    src: "/media/produto-mangueira-succao.jpg",
-    alt: "Mangueira de sucção azul espiralada",
-    title: "Mangueiras",
-    caption: "Sucção, ar, água, jato e linhas hidráulicas.",
+    src: "/media/produtos-mangueiras-succao.jpg",
+    alt: "Mangueiras de sucção espiraladas coloridas",
+    title: "Mangueiras de sucção",
+    caption: "Mangotes espiralados para sucção e descarga.",
   },
   {
     src: "/media/produto-engate.jpg",

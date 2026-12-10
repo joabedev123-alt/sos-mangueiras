@@ -25,9 +25,9 @@ const gallery = [
     caption: "Engates e conexões de apoio",
   },
   {
-    src: "/media/produto-mangueira-succao.jpg",
-    alt: "Mangueira de sucção",
-    caption: "Mangueiras de sucção e condução",
+    src: "/media/produtos-mangueiras-succao.jpg",
+    alt: "Mangueiras de sucção espiraladas coloridas",
+    caption: "Mangueiras de sucção em várias cores e bitolas",
   },
   {
     src: "/media/produtos-parafusos-porcas.jpg",
