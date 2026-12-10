@@ -940,7 +940,12 @@ h4,
   }
 
   .unit-spotlight-media {
-    aspect-ratio: 16 / 11;
+    aspect-ratio: 16 / 10;
+  }
+
+  .unit-spotlight-media img {
+    object-fit: cover;
+    object-position: center;
   }
 
   .unit-spotlight-body {

@@ -37,7 +37,7 @@ export const siteConfig = {
       hoursNote: "Consulte o horário pelo WhatsApp",
       contactConfirmed: true as boolean,
       isPrimary: true as boolean,
-      image: "/media/fachada-valparaiso.jpg",
+      image: "/media/fachada-valparaiso-v2.jpg",
       imageAlt: "Fachada e interior da SOS em Valparaíso de Goiás",
       contactCta: "Contato Valparaíso",
       notes: [
