@@ -8,7 +8,8 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "start": "next start",
+    "build:dist": "node scripts/build-dist.mjs",
+    "start": "npx serve dist",
     "lint": "eslint",
     "catalog:parse": "python scripts/parse_catalog.py"
   },

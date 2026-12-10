@@ -6,7 +6,10 @@ import { getCategories, getCategory, getFamiliesByCategory } from "@/lib/catalog
 
 type Props = { params: Promise<{ categoria: string }> };
 
-export async function generateStaticParams() {
+export const dynamicParams = false;
+export const dynamic = "force-static";
+
+export function generateStaticParams() {
   return getCategories().map((category) => ({ categoria: category.slug }));
 }
 
