@@ -79,7 +79,7 @@ export const siteConfig = {
         "Serviço de prensagem e montagem. Informe o equipamento e envie referências da mangueira, das extremidades e das medidas.",
       href: "/servicos/prensagem-de-mangueiras-hidraulicas",
       icon: "bi-gear-wide-connected",
-      image: "/media/produto-terminal.jpg",
+      image: "/media/servico-prensagem-mangueiras.jpg",
     },
     {
       slug: "torno-e-solda",

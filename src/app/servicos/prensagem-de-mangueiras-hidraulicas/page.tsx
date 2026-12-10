@@ -28,8 +28,8 @@ export default function PrensagemPage() {
         "Medidas, bitola ou código do catálogo",
         "Fotos do ponto de instalação",
       ]}
-      imageSrc="/media/produto-terminal.jpg"
-      imageAlt="Terminais usados na montagem de mangueiras hidráulicas"
+      imageSrc="/media/servico-prensagem-mangueiras.jpg"
+      imageAlt="Prensa de mangueiras hidráulicas e mangueiras prensadas com terminais metálicos"
     />
   );
 }

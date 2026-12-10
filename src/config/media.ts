@@ -53,7 +53,7 @@ export const workHighlights = [
   {
     title: "Prensagem sob medida",
     text: "Montamos mangueiras hidráulicas conforme a aplicação: equipamento, bitola, pressão e terminais. Você envia foto e medidas; a equipe orienta a melhor solução.",
-    image: "/media/produto-terminal.jpg",
+    image: "/media/servico-prensagem-mangueiras.jpg",
     href: "/servicos/prensagem-de-mangueiras-hidraulicas",
   },
   {
