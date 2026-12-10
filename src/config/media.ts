@@ -59,7 +59,7 @@ export const workHighlights = [
   {
     title: "Torno e solda",
     text: "Quando a peça precisa de usinagem, recuperação ou solda, avaliamos por demanda. Ideal para manutenção de componentes e adaptações pontuais.",
-    image: "/media/produto-valvula.jpg",
+    image: "/media/servico-torno-solda.jpg",
     href: "/servicos/torno-e-solda",
   },
   {

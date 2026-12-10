@@ -90,7 +90,7 @@ export const siteConfig = {
         "Atendimento conforme a peça e o serviço necessário. Envie uma foto e explique o que precisa ser feito.",
       href: "/servicos/torno-e-solda",
       icon: "bi-tools",
-      image: "/media/produto-valvula.jpg",
+      image: "/media/servico-torno-solda.jpg",
     },
     {
       slug: "fabricacao-de-conexoes",

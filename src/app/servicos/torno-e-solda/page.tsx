@@ -26,8 +26,8 @@ export default function TornoSoldaPage() {
         "Material, dimensões aproximadas e quantidade",
         "Desenho ou amostra, se houver",
       ]}
-      imageSrc="/media/produto-valvula.jpg"
-      imageAlt="Componente metálico típico de demandas de torno e solda"
+      imageSrc="/media/servico-torno-solda.jpg"
+      imageAlt="Serviço de solda industrial em oficina metálica"
     />
   );
 }
