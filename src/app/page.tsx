@@ -324,8 +324,45 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. Consulta ao catálogo — secundária */}
-      <section className="section-tight section-white">
+      {/* 8. Fixadores / parafusos e porcas */}
+      <section className="section section-white">
+        <div className="container">
+          <div className="row g-4 align-items-center">
+            <div className="col-lg-5">
+              <p className="eyebrow" style={{ color: "#a88600" }}>
+                Fixadores
+              </p>
+              <h2 className="section-title">{siteConfig.fasteners.title}</h2>
+              <div className="fillet" />
+              <p>{siteConfig.fasteners.text}</p>
+              <Link className="btn btn-sos" href={siteConfig.fasteners.href}>
+                Ver no catálogo
+              </Link>
+            </div>
+            <div className="col-lg-7">
+              <div className="row g-3">
+                {siteConfig.fasteners.images.map((image) => (
+                  <div className="col-sm-6" key={image.src}>
+                    <div className="media-frame">
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        width={800}
+                        height={600}
+                        loading="lazy"
+                        style={{ width: "100%", height: 240, objectFit: "cover" }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 9. Consulta ao catálogo — secundária */}
+      <section className="section-tight section-light">
         <div className="container">
           <div className="catalog-cta d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
             <p className="mb-0">
@@ -338,7 +375,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. Unidades */}
+      {/* 10. Unidades */}
       <section className="section section-light">
         <div className="container">
           <div className="row mb-4">

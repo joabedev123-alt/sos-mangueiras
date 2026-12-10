@@ -111,16 +111,31 @@ export const siteConfig = {
       caption: "Linha de produtos para reposição e montagem",
     },
     {
-      src: "/media/produto-buzina.jpg",
-      alt: "Componente de linha pesada",
-      caption: "Componentes para caminhões e utilitários",
+      src: "/media/produtos-parafusos-porcas.jpg",
+      alt: "Diversos modelos de parafuso Allen e porcas em aço e ferro",
+      caption: "Diversos modelos de parafuso e porca — aço e ferro",
     },
     {
-      src: "/media/hero-oficina.jpg",
-      alt: "Identidade e material visual da SOS",
-      caption: "Identidade e material da oficina",
+      src: "/media/produtos-parafusos-porcas-2.jpg",
+      alt: "Parafusos Allen pretos e porcas metálicas em vários tamanhos",
+      caption: "Parafusos Allen e porcas para montagem mecânica",
     },
   ],
+  fasteners: {
+    title: "Diversos modelos de parafuso e porca — aço e ferro",
+    text: "Linha de fixadores para máquinas, veículos e montagens: parafusos Allen, porcas e medidas sob consulta no catálogo.",
+    href: "/catalogo/fixadores",
+    images: [
+      {
+        src: "/media/produtos-parafusos-porcas.jpg",
+        alt: "Parafusos Allen prateados e pretos com porcas",
+      },
+      {
+        src: "/media/produtos-parafusos-porcas-2.jpg",
+        alt: "Assortimento de parafusos e porcas em aço e ferro",
+      },
+    ],
+  },
   missingPhotos: [
     "Fachada das unidades",
     "Bancada em operação",

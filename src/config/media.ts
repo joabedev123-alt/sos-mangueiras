@@ -47,6 +47,18 @@ export const productGallery = [
     title: "Oficina",
     caption: "Demanda avaliada por foto, medida ou amostra.",
   },
+  {
+    src: "/media/produtos-parafusos-porcas.jpg",
+    alt: "Diversos modelos de parafuso Allen e porcas",
+    title: "Parafusos e porcas",
+    caption: "Modelos em aço e ferro para fixação mecânica.",
+  },
+  {
+    src: "/media/produtos-parafusos-porcas-2.jpg",
+    alt: "Parafusos Allen pretos e porcas metálicas",
+    title: "Fixadores",
+    caption: "Allen, porcas e medidas sob consulta no catálogo.",
+  },
 ] as const;
 
 export const workHighlights = [

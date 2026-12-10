@@ -29,6 +29,16 @@ const gallery = [
     alt: "Mangueira de sucção",
     caption: "Mangueiras de sucção e condução",
   },
+  {
+    src: "/media/produtos-parafusos-porcas.jpg",
+    alt: "Parafusos Allen e porcas em aço e ferro",
+    caption: "Diversos modelos de parafuso e porca — aço e ferro",
+  },
+  {
+    src: "/media/produtos-parafusos-porcas-2.jpg",
+    alt: "Parafusos Allen pretos e porcas metálicas",
+    caption: "Parafusos Allen e porcas para montagem",
+  },
 ];
 
 export default function TrabalhosPage() {
